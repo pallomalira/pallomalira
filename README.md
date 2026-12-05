@@ -19,7 +19,7 @@ Estudante de Sistemas de Informação na UFRPE, com previsão de formação em a
 
 | Projeto | Descrição | Tecnologias |
 |:--|:--|:--|
-| 📊 [Acidentes de Trabalho no Brasil](https://github.com/pallomalira/projeto-sad) | BI com dados públicos da CAT/INSS: ETL, data warehouse em modelo estrela e dashboard | Pentaho · PostgreSQL · Power BI |
+| 📊 [Acidentes de Trabalho no Brasil](https://github.com/pallomalira/acidentes-trabalho-bi) | BI com dados públicos da CAT/INSS: ETL, data warehouse em modelo estrela e dashboard | Pentaho · PostgreSQL · Power BI |
 | 🏠 [Imóveis Aqui](https://github.com/AllyssonBarbosa/imoveis-aqui) | Marketplace de imóveis feito em equipe, com sistema web e aplicativo Android | Django · Flutter · API REST |
 | 🐍 [Linguagem para Dataframes](https://github.com/pallomalira/dataframe) | Operações em planilhas com análise léxica e sintática | Python · Pandas · PLY |
 | 🧩 [Maze Data Structures](https://github.com/pallomalira/Maze-Data-Structures) | Jogo educacional sobre Fila, Pilha, Lista Encadeada, Árvore e Grafo | React · JavaScript |
